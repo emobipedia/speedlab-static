@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Creator Flow Blog Placeholder</title>
+  <desc id="desc">Generic blog cover for posts without a dedicated image.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="980" cy="120" r="150" fill="#ff6600" opacity="0.16"/>
+  <circle cx="240" cy="560" r="180" fill="#ff6600" opacity="0.08"/>
+  <path d="M140 470 C 280 360, 420 360, 560 470 S 840 580, 1060 430" fill="none" stroke="#ff6600" stroke-width="14" stroke-linecap="round" opacity="0.75"/>
+  <text x="80" y="180" fill="#ff6600" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="8">CREATOR FLOW</text>
+  <text x="80" y="330" fill="#ffffff" font-family="Outfit, Inter, Arial, sans-serif" font-size="82" font-weight="800">BLOG</text>
+  <text x="80" y="400" fill="#d1d5db" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="500">Resurse si articole despre marketing digital</text>
+</svg>

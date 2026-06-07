@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Ads comparison image</title>
+  <desc id="desc">Cover for the online advertising comparison article.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1d2433"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="960" cy="125" r="155" fill="#ff6600" opacity="0.16"/>
+  <rect x="150" y="350" width="250" height="170" rx="22" fill="#ff6600" opacity="0.12" stroke="#ff6600" stroke-width="3"/>
+  <rect x="460" y="320" width="250" height="200" rx="22" fill="#ff6600" opacity="0.08" stroke="#ff6600" stroke-width="3"/>
+  <rect x="770" y="390" width="250" height="130" rx="22" fill="#ff6600" opacity="0.14" stroke="#ff6600" stroke-width="3"/>
+  <text x="80" y="175" fill="#ff6600" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="8">CREATOR FLOW</text>
+  <text x="80" y="320" fill="#ffffff" font-family="Outfit, Inter, Arial, sans-serif" font-size="72" font-weight="800">PUBLICITATE</text>
+  <text x="80" y="395" fill="#ffffff" font-family="Outfit, Inter, Arial, sans-serif" font-size="72" font-weight="800">ONLINE CLUJ</text>
+  <text x="80" y="468" fill="#d1d5db" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="500">Google Ads, Meta Ads si decizii comparate</text>
+</svg>

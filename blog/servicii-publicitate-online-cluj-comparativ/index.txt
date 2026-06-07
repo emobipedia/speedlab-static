@@ -1,0 +1,103 @@
+1:"$Sreact.fragment"
+2:I[1398,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+3:I[9766,[],""]
+4:I[960,["39","static/chunks/app/error-9eb45a9439e0ce32.js"],"default"]
+5:I[8924,[],""]
+12:I[7150,[],""]
+:HL["/_next/static/css/157d6c32d17b04c6.css","style"]
+0:{"P":null,"b":"X6VMD5qJBPqdEmsn3kSKO","p":"","c":["","blog","servicii-publicitate-online-cluj-comparativ",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","servicii-publicitate-online-cluj-comparativ","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/157d6c32d17b04c6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"scroll-smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"CreativeFlow\",\"url\":\"https://speedlab.emobipedia.com\",\"logo\":\"https://speedlab.emobipedia.com/logo.png\",\"description\":\"Agenție de marketing digital full-service în Cluj-Napoca. Publicitate online, SEO, branding și strategie de conținut.\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Str. Observatorului 34\",\"addressLocality\":\"Cluj-Napoca\",\"addressRegion\":\"Cluj\",\"postalCode\":\"400000\",\"addressCountry\":\"RO\"},\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer support\",\"email\":\"contact@speedlab.emobipedia.com\",\"availableLanguage\":[\"Romanian\",\"English\"]},\"sameAs\":[\"https://facebook.com/creativeflow\",\"https://instagram.com/creativeflow\",\"https://linkedin.com/company/creativeflow\"]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Acasă\",\"item\":\"https://speedlab.emobipedia.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Servicii\",\"item\":\"https://speedlab.emobipedia.com/servicii\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Blog\",\"item\":\"https://speedlab.emobipedia.com/blog\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Contact\",\"item\":\"https://speedlab.emobipedia.com/contact\"}]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"CreativeFlow\",\"image\":\"https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=630&fit=crop\",\"@id\":\"https://speedlab.emobipedia.com/#business\",\"url\":\"https://speedlab.emobipedia.com\",\"telephone\":\"+40 7xx xxx xxx\",\"priceRange\":\"$$\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Str. Observatorului 34\",\"addressLocality\":\"Cluj-Napoca\",\"addressRegion\":\"Cluj\",\"postalCode\":\"400000\",\"addressCountry\":\"RO\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":46.7712,\"longitude\":23.6236},\"openingHoursSpecification\":{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\"],\"opens\":\"09:00\",\"closes\":\"18:00\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Cluj-Napoca\",\"sameAs\":\"https://en.wikipedia.org/wiki/Cluj-Napoca\"},{\"@type\":\"Country\",\"name\":\"România\",\"sameAs\":\"https://en.wikipedia.org/wiki/Romania\"}]}"}}]]}],["$","body",null,{"className":"__variable_f367f3 __variable_ed3508 antialiased selection:bg-[#ff6600]/30 selection:text-white","children":["$","div",null,{"className":"page-shell","children":[["$","div",null,{"className":"bg-orb bg-orb-left"}],["$","div",null,{"className":"bg-orb bg-orb-right"}],["$","$L2",null,{}],["$","div",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$4","errorStyles":[],"errorScripts":[],"template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"section-shell flex flex-col items-center justify-center min-h-[50vh] text-center","children":["$","div",null,{"className":"site-container max-w-lg","children":["$L6","$L7","$L8","$L9"]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$La","$Lb","$Lc"]}]}]]}]]}],{"children":["blog","$Ld",{"children":[["slug","servicii-publicitate-online-cluj-comparativ","d"],"$Le",{"children":["__PAGE__","$Lf",{},null,false]},null,false]},null,false]},["$L10",[],[]],false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+13:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-1cbf59d25a49fb83.js","953","static/chunks/app/blog/%5Bslug%5D/page-8e2905f477e96cb4.js"],""]
+14:I[8455,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+15:I[5423,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+16:I[4714,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+18:I[4431,[],"OutletBoundary"]
+1a:I[5278,[],"AsyncMetadataOutlet"]
+1c:I[4431,[],"ViewportBoundary"]
+1e:I[4431,[],"MetadataBoundary"]
+1f:"$Sreact.suspense"
+6:["$","span",null,{"className":"eyebrow mx-auto","children":"404"}]
+7:["$","h1",null,{"className":"display-title mt-6","children":"Pagina nu a fost găsită"}]
+8:["$","p",null,{"className":"section-copy mt-4","children":"Pagina pe care o cauți nu există sau a fost mutată."}]
+9:["$","$L13",null,{"href":"/","className":"premium-button premium-button-primary mt-8 inline-flex","children":"Înapoi la Acasă"}]
+a:["$","$L14",null,{}]
+b:["$","$L15",null,{}]
+c:["$","$L16",null,{}]
+d:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+e:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+f:["$","$1","c",{"children":["$L17",null,["$","$L18",null,{"children":["$L19",["$","$L1a",null,{"promise":"$@1b"}]]}]]}]
+10:["$","div","l",{"className":"section-shell flex flex-col items-center justify-center min-h-[50vh]","children":["$","div",null,{"className":"site-container text-center","children":["$","div",null,{"className":"inline-flex items-center gap-2 text-white/40","children":[["$","svg",null,{"className":"h-5 w-5 animate-spin","viewBox":"0 0 24 24","fill":"none","xmlns":"http://www.w3.org/2000/svg","children":[["$","circle",null,{"cx":"12","cy":"12","r":"10","stroke":"currentColor","strokeWidth":"4","className":"opacity-25"}],["$","path",null,{"fill":"currentColor","d":"M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z","className":"opacity-75"}]]}],["$","span",null,{"className":"text-sm","children":"Se încarcă..."}]]}]}]}]
+11:["$","$1","h",{"children":[null,[["$","$L1c",null,{"children":"$L1d"}],null],["$","$L1e",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1f",null,{"fallback":null,"children":"$L20"}]}]}]]}]
+21:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-1cbf59d25a49fb83.js","953","static/chunks/app/blog/%5Bslug%5D/page-8e2905f477e96cb4.js"],"Image"]
+22:T1aed,<p># Servicii de publicitate online în Cluj: Strategia optimă pentru 2026</p>
+
+<p>Piața digitală este într-o continuă schimbare, iar antreprenorii care caută <strong>servicii publicitate online Cluj</strong> se confruntă adesea cu o dilemă majoră: unde ar trebui să își direcționeze bugetul pentru a obține cel mai bun randament? Într-un oraș precum Cluj-Napoca, unde competiția este acerbă în aproape orice domeniu, de la imobiliare la IT, o strategie de promovare bine pusă la punct nu este doar un avantaj, ci o necesitate pentru supraviețuirea brandului.</p>
+
+<p>La Creator Flow, am analizat sute de campanii și am ajuns la o concluzie clară: nu există o singură platformă "magică". Succesul depinde de modelul tău de business, de audiența țintă și de etapa în care se află clienții tăi în procesul de cumpărare.</p>
+
+<h2>Google Ads: Captarea intenției de cumpărare imediate</h2>
+
+<p>Atunci când utilizatorii au o nevoie urgentă, primul lor instinct este să caute pe Google. Dacă oferi servicii de urgență (ex: instalații, tractări) sau produse specifice pe care oamenii le caută activ (ex: "apartamente de vânzare Cluj"), Google Ads este canalul tău principal. Prin aceste <strong>servicii publicitate online Cluj</strong>, noi ne asigurăm că brandul tău apare exact în momentul în care intenția de cumpărare este la cote maxime.</p>
+
+<h3>Avantajele campaniilor Search</h3>
+
+<p>Principalul beneficiu al Google Ads este relevanța. Plătești doar atunci când cineva dă click pe reclama ta, iar acea persoană a tastat deja cuvintele cheie pe care le-ai licitat. Acest lucru face ca rata de conversie să fie, de obicei, mult mai ridicată decât pe rețelele sociale. Totuși, costul per click (CPC) poate fi ridicat în nișele competitive din Cluj, ceea ce necesită o optimizare constantă a scorului de calitate.</p>
+
+<h2>Meta Ads: Construirea comunității și a dorinței de brand</h2>
+
+<p>Spre deosebire de Google, unde oamenii caută soluții, pe Facebook și Instagram (Meta Ads) oamenii descoperă branduri. Aceasta este platforma ideală pentru produse vizuale, stil de viață, modă sau evenimente. Dacă business-ul tău din Cluj se bazează pe impulsul de moment sau pe estetică, Meta este locul unde trebuie să fii prezent.</p>
+
+<h3>Puterea targetării vizuale</h3>
+
+<p>Meta permite o segmentare incredibil de detaliată bazată pe interese, comportamente și date demografice. Putem livra reclame specifice pentru locuitorii din cartierele noi ale Clujului sau pentru tinerii profesioniști din IT. Prin campanii de tip Video Ads sau Carousel, construim o poveste în jurul brandului tău, transformând simplii spectatori în clienți loiali.</p>
+
+<h2>TikTok Ads: Noua frontieră a atenției digitale</h2>
+
+<p>Nu mai este demult o platformă doar pentru copii. TikTok a devenit un motor de căutare și de descoperire pentru generația Z și Millennials. Pentru afacerile din Cluj care vor să pară moderne și accesibile, TikTok Ads oferă o rată de engagement surprinzător de mare la costuri încă mai mici decât pe restul platformelor. Secretul aici este conținutul "nativ" – reclame care nu arată ca niște reclame.</p>
+
+<h2>Cum alegi platforma potrivită pentru afacerea ta?</h2>
+
+<p>Pentru a lua cea mai bună decizie în privința acestor <strong>servicii publicitate online Cluj</strong>, trebuie să îți pui câteva întrebări fundamentale:</p>
+
+<li> <strong>Clienții mei mă caută activ?</strong> Dacă da, alege Google Ads.</li>
+<li> <strong>Produsul meu necesită educație sau stimulare vizuală?</strong> Dacă da, alege Meta Ads.</li>
+<li> <strong>Vreau să construiesc awareness rapid într-o audiență tânără?</strong> TikTok este soluția.</li>
+
+<p>În majoritatea cazurilor, o strategie hibridă funcționează cel mai bine. De exemplu, folosim Google Ads pentru a atrage clienții cu intenție clară și Meta Ads pentru remarketing, reamintindu-le celor care au vizitat site-ul să finalizeze achiziția.</p>
+
+<h3>Importanța Măsurării Rezultatelor (Tracking)</h3>
+
+<p>Indiferent de platforma aleasă, succesul campaniilor tale din Cluj depinde de date. Fără o configurare corectă a Facebook Pixel, Google Tag Manager sau GA4, vei "trage la țintă pe întuneric". La Creator Flow, punem un accent imens pe trasabilitatea fiecărui leu investit, oferindu-ți rapoarte clare despre numărul de lead-uri și vânzări generate.</p>
+
+<h2>Optimizarea Bugetului în Funcție de Sezon</h2>
+
+<p>Cluj-Napoca este un oraș cu o dinamică specifică. Perioadele de vârf, cum ar fi marile festivaluri (Untold, Electric Castle) sau începutul anului universitar, pot influența masiv costurile publicității. O agenție cu experiență locală știe când să accelereze cheltuielile și când să le tempereze pentru a evita risipa bugetară.</p>
+
+<h2>Concluzie: Investiție Inteligentă în Promovare</h2>
+
+<p>Alegerea unor <strong>servicii publicitate online Cluj</strong> nu este despre a cheltui bani, ci despre a investi în creștere. Fie că alegi precizia Google, impactul vizual Meta sau inovația TikTok, obiectivul trebuie să fie întotdeauna profitabilitatea. Echipa Creator Flow este aici să te ghideze prin acest ecosistem complex, asigurându-se că mesajul tău ajunge la oamenii potriviți, la momentul potrivit.</p>
+
+<p>---</p>
+
+<h2>Întrebări Frecvente</h2>
+
+<h3>Ce buget minim este necesar pentru Google Ads în Cluj?</h3>
+<p>Bugetul variază în funcție de nișă și competiție. Totuși, pentru a colecta date relevante și a vedea primele rezultate, recomandăm un start de minim 500-1000 EUR lunar. În nișele foarte competitive, bugetul poate crește semnificativ pentru a asigura o cotă de afișare dominantă.</p>
+
+<h3>Sunt eficiente reclamele pe TikTok pentru afaceri B2B?</h3>
+<p>TikTok oferă oportunități de awareness incredibile, însă pentru conversii B2B directe (lead generation), Google Ads și LinkedIn rămân liderii pieței. Totuși, TikTok poate fi folosit excelent în B2B pentru a umaniza brandul și a recruta talente.</p>
+
+<h3>Cât de repede se văd rezultatele din campaniile PPC?</h3>
+<p>Spre deosebire de SEO, publicitatea plătită (PPC) aduce trafic pe site din prima zi de activare a campaniilor. Rezultatele în termeni de vânzări sau lead-uri depind însă și de calitatea landing page-ului și de oferta ta comercială.</p>
+
+<h3>De ce am nevoie de o agenție pentru a gestiona aceste campanii?</h3>
+<p>Platformele publicitare devin din ce în ce mai complexe. O agenție aduce expertiză tehnică, acces la tool-uri avansate de analiză și capacitatea de a optimiza campaniile zilnic, prevenind risipa bugetară pe click-uri irelevante.</p>
+
+<p>---</p>
+
+<p><em>Ești gata să îți crești afacerea? Contactează Creator Flow pentru o strategie de publicitate online adaptată obiectivelor tale.</em></p>17:["$","article",null,{"className":"section-shell","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Servicii publicitate online Cluj: Unde să investești bugetul?\",\"description\":\"Ghid complet despre servicii publicitate online Cluj. Află diferențele dintre Google Ads și Facebook Ads și care platformă aduce rezultate mai bune.\",\"image\":\"https://speedlab.emobipedia.com/images/blog/servicii-publicitate-online-cluj-comparativ.webp\",\"author\":{\"@type\":\"Organization\",\"name\":\"Creator Flow\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Creator Flow\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://speedlab.emobipedia.com/blog/servicii-publicitate-online-cluj-comparativ\"}}"}}],null,["$","div",null,{"className":"site-container","children":[["$","div",null,{"className":"grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Publicitate Online"}],["$","h1",null,{"className":"display-title mt-6 max-w-4xl text-balance","children":"Servicii publicitate online Cluj: Unde să investești bugetul?"}],"",["$","p",null,{"className":"section-copy mt-4 max-w-2xl","children":"Ghid complet despre servicii publicitate online Cluj. Află diferențele dintre Google Ads și Facebook Ads și care platformă aduce rezultate mai bune."}]]}],["$","div",null,{"className":"surface overflow-hidden rounded-[2rem] p-3 md:p-4","children":["$","div",null,{"className":"relative aspect-[4/3] overflow-hidden rounded-[1.6rem]","children":["$","$L21",null,{"src":"/images/blog/servicii-publicitate-online-cluj-comparativ.webp","alt":"Servicii publicitate online Cluj: Unde să investești bugetul?","fill":true,"priority":true,"className":"object-cover"}]}]}]]}],["$","div",null,{"className":"mt-12 max-w-3xl blog-content","children":["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$22"}}]}],"$L23",false,"$L24"]}]]}]
+23:["$","div",null,{"className":"mt-10 flex flex-wrap gap-3 max-w-3xl","children":[["$","span","Google Ads Cluj",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","Google Ads Cluj"]}],["$","span","Facebook Ads Cluj",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","Facebook Ads Cluj"]}],["$","span","TikTok Ads Romania",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","TikTok Ads Romania"]}],["$","span","publicitate PPC",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","publicitate PPC"]}]]}]
+24:["$","div",null,{"className":"mt-12 max-w-3xl","children":["$","$L13",null,{"href":"/blog","className":"premium-button premium-button-secondary inline-flex","children":"← Înapoi la blog"}]}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#212121"}]]
+19:null
+1b:{"metadata":[["$","title","0",{"children":"Servicii publicitate online Cluj: Unde să investești bugetul? | Creator Flow Blog | CreativeFlow"}],["$","meta","1",{"name":"description","content":"Ghid complet despre servicii publicitate online Cluj. Află diferențele dintre Google Ads și Facebook Ads și care platformă aduce rezultate mai bune."}],["$","meta","2",{"name":"keywords","content":"Google Ads Cluj, Facebook Ads Cluj, TikTok Ads Romania, publicitate PPC"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://speedlab.emobipedia.com/blog/servicii-publicitate-online-cluj-comparativ/"}],["$","meta","5",{"property":"og:title","content":"Servicii publicitate online Cluj: Unde să investești bugetul?"}],["$","meta","6",{"property":"og:description","content":"Ghid complet despre servicii publicitate online Cluj. Află diferențele dintre Google Ads și Facebook Ads și care platformă aduce rezultate mai bune."}],["$","meta","7",{"property":"og:image","content":"https://speedlab.emobipedia.com/images/blog/servicii-publicitate-online-cluj-comparativ.webp"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Servicii publicitate online Cluj: Unde să investești bugetul?"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"CreativeFlow – Agenție Marketing Digital Cluj"}],["$","meta","14",{"name":"twitter:description","content":"Strategie, creativitate și execuție pentru brandul tău. Marketing digital care aduce rezultate măsurabile."}],["$","meta","15",{"name":"twitter:image","content":"https://speedlab.emobipedia.com/images/blog/servicii-publicitate-online-cluj-comparativ.webp"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","meta","18",{"name":"twitter:image:alt","content":"Servicii publicitate online Cluj: Unde să investești bugetul?"}]],"error":null,"digest":"$undefined"}
+20:"$1b:metadata"

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Branding image</title>
+  <desc id="desc">Cover for the branding and visual identity article.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#2a1f29"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="965" cy="125" r="160" fill="#ff6600" opacity="0.16"/>
+  <path d="M160 470 L260 350 L360 430 L460 300 L560 420" fill="none" stroke="#ff6600" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="160" cy="470" r="14" fill="#ff6600"/>
+  <circle cx="260" cy="350" r="14" fill="#ff6600"/>
+  <circle cx="360" cy="430" r="14" fill="#ff6600"/>
+  <circle cx="460" cy="300" r="14" fill="#ff6600"/>
+  <circle cx="560" cy="420" r="14" fill="#ff6600"/>
+  <text x="80" y="175" fill="#ff6600" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="8">CREATOR FLOW</text>
+  <text x="80" y="320" fill="#ffffff" font-family="Outfit, Inter, Arial, sans-serif" font-size="76" font-weight="800">BRANDING</text>
+  <text x="80" y="395" fill="#ffffff" font-family="Outfit, Inter, Arial, sans-serif" font-size="76" font-weight="800">IDENTITATE</text>
+  <text x="80" y="468" fill="#d1d5db" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="500">Un sistem vizual coerent pentru crestere</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1600" height="1000" rx="56" fill="#141414"/>
+<rect x="130" y="120" width="1340" height="760" rx="48" fill="#1B1B21" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+<rect x="210" y="210" width="500" height="42" rx="21" fill="#FF6600"/>
+<rect x="210" y="290" width="320" height="18" rx="9" fill="white" fill-opacity="0.12"/>
+<rect x="210" y="328" width="410" height="18" rx="9" fill="white" fill-opacity="0.08"/>
+<rect x="210" y="390" width="550" height="260" rx="34" fill="#17171C"/>
+<path d="M260 590L380 480L470 540L560 430L700 500" stroke="#FF8A2A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="840" y="200" width="440" height="560" rx="38" fill="#17171C" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+<rect x="900" y="260" width="320" height="28" rx="14" fill="white" fill-opacity="0.12"/>
+<rect x="900" y="314" width="250" height="18" rx="9" fill="white" fill-opacity="0.08"/>
+<rect x="900" y="370" width="320" height="140" rx="26" fill="url(#paint0_linear)"/>
+<rect x="900" y="542" width="280" height="18" rx="9" fill="white" fill-opacity="0.08"/>
+<rect x="900" y="578" width="230" height="18" rx="9" fill="white" fill-opacity="0.08"/>
+<rect x="900" y="622" width="180" height="54" rx="27" fill="#FF6600"/>
+<defs>
+<linearGradient id="paint0_linear" x1="900" y1="370" x2="1220" y2="510" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF6600"/>
+<stop offset="1" stop-color="#FFFFFF" stop-opacity="0.06"/>
+</linearGradient>
+</defs>
+</svg>

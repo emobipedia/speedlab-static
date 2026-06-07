@@ -1,0 +1,115 @@
+1:"$Sreact.fragment"
+2:I[1398,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+3:I[9766,[],""]
+4:I[960,["39","static/chunks/app/error-9eb45a9439e0ce32.js"],"default"]
+5:I[8924,[],""]
+12:I[7150,[],""]
+:HL["/_next/static/css/157d6c32d17b04c6.css","style"]
+0:{"P":null,"b":"X6VMD5qJBPqdEmsn3kSKO","p":"","c":["","blog","campanii-google-ads-facebook-ads-comparatie",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","campanii-google-ads-facebook-ads-comparatie","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/157d6c32d17b04c6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"scroll-smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"CreativeFlow\",\"url\":\"https://speedlab.emobipedia.com\",\"logo\":\"https://speedlab.emobipedia.com/logo.png\",\"description\":\"Agenție de marketing digital full-service în Cluj-Napoca. Publicitate online, SEO, branding și strategie de conținut.\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Str. Observatorului 34\",\"addressLocality\":\"Cluj-Napoca\",\"addressRegion\":\"Cluj\",\"postalCode\":\"400000\",\"addressCountry\":\"RO\"},\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer support\",\"email\":\"contact@speedlab.emobipedia.com\",\"availableLanguage\":[\"Romanian\",\"English\"]},\"sameAs\":[\"https://facebook.com/creativeflow\",\"https://instagram.com/creativeflow\",\"https://linkedin.com/company/creativeflow\"]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Acasă\",\"item\":\"https://speedlab.emobipedia.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Servicii\",\"item\":\"https://speedlab.emobipedia.com/servicii\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Blog\",\"item\":\"https://speedlab.emobipedia.com/blog\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Contact\",\"item\":\"https://speedlab.emobipedia.com/contact\"}]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"CreativeFlow\",\"image\":\"https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=630&fit=crop\",\"@id\":\"https://speedlab.emobipedia.com/#business\",\"url\":\"https://speedlab.emobipedia.com\",\"telephone\":\"+40 7xx xxx xxx\",\"priceRange\":\"$$\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Str. Observatorului 34\",\"addressLocality\":\"Cluj-Napoca\",\"addressRegion\":\"Cluj\",\"postalCode\":\"400000\",\"addressCountry\":\"RO\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":46.7712,\"longitude\":23.6236},\"openingHoursSpecification\":{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\"],\"opens\":\"09:00\",\"closes\":\"18:00\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Cluj-Napoca\",\"sameAs\":\"https://en.wikipedia.org/wiki/Cluj-Napoca\"},{\"@type\":\"Country\",\"name\":\"România\",\"sameAs\":\"https://en.wikipedia.org/wiki/Romania\"}]}"}}]]}],["$","body",null,{"className":"__variable_f367f3 __variable_ed3508 antialiased selection:bg-[#ff6600]/30 selection:text-white","children":["$","div",null,{"className":"page-shell","children":[["$","div",null,{"className":"bg-orb bg-orb-left"}],["$","div",null,{"className":"bg-orb bg-orb-right"}],["$","$L2",null,{}],["$","div",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$4","errorStyles":[],"errorScripts":[],"template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"section-shell flex flex-col items-center justify-center min-h-[50vh] text-center","children":["$","div",null,{"className":"site-container max-w-lg","children":["$L6","$L7","$L8","$L9"]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$La","$Lb","$Lc"]}]}]]}]]}],{"children":["blog","$Ld",{"children":[["slug","campanii-google-ads-facebook-ads-comparatie","d"],"$Le",{"children":["__PAGE__","$Lf",{},null,false]},null,false]},null,false]},["$L10",[],[]],false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+13:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-1cbf59d25a49fb83.js","953","static/chunks/app/blog/%5Bslug%5D/page-8e2905f477e96cb4.js"],""]
+14:I[8455,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+15:I[5423,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+16:I[4714,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+18:I[4431,[],"OutletBoundary"]
+1a:I[5278,[],"AsyncMetadataOutlet"]
+1c:I[4431,[],"ViewportBoundary"]
+1e:I[4431,[],"MetadataBoundary"]
+1f:"$Sreact.suspense"
+6:["$","span",null,{"className":"eyebrow mx-auto","children":"404"}]
+7:["$","h1",null,{"className":"display-title mt-6","children":"Pagina nu a fost găsită"}]
+8:["$","p",null,{"className":"section-copy mt-4","children":"Pagina pe care o cauți nu există sau a fost mutată."}]
+9:["$","$L13",null,{"href":"/","className":"premium-button premium-button-primary mt-8 inline-flex","children":"Înapoi la Acasă"}]
+a:["$","$L14",null,{}]
+b:["$","$L15",null,{}]
+c:["$","$L16",null,{}]
+d:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+e:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+f:["$","$1","c",{"children":["$L17",null,["$","$L18",null,{"children":["$L19",["$","$L1a",null,{"promise":"$@1b"}]]}]]}]
+10:["$","div","l",{"className":"section-shell flex flex-col items-center justify-center min-h-[50vh]","children":["$","div",null,{"className":"site-container text-center","children":["$","div",null,{"className":"inline-flex items-center gap-2 text-white/40","children":[["$","svg",null,{"className":"h-5 w-5 animate-spin","viewBox":"0 0 24 24","fill":"none","xmlns":"http://www.w3.org/2000/svg","children":[["$","circle",null,{"cx":"12","cy":"12","r":"10","stroke":"currentColor","strokeWidth":"4","className":"opacity-25"}],["$","path",null,{"fill":"currentColor","d":"M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z","className":"opacity-75"}]]}],["$","span",null,{"className":"text-sm","children":"Se încarcă..."}]]}]}]}]
+11:["$","$1","h",{"children":[null,[["$","$L1c",null,{"children":"$L1d"}],null],["$","$L1e",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1f",null,{"fallback":null,"children":"$L20"}]}]}]]}]
+21:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-1cbf59d25a49fb83.js","953","static/chunks/app/blog/%5Bslug%5D/page-8e2905f477e96cb4.js"],"Image"]
+22:T1d5a,<p># Campanii Google Ads vs Facebook Ads: Dualitatea succesului online</p>
+
+<p>Pentru orice antreprenor care dorește să investească în publicitate plătită (PPC), întrebarea fundamentală este: unde vor aduce banii mei cel mai bun rezultat? Lupta dintre <strong>campanii Google Ads Facebook Ads</strong> nu este despre care platformă este "mai bună", ci despre care este mai potrivită pentru obiectivele tale specifice în acest moment. Fiecare platformă are o psihologie a utilizatorului diferită și necesită o abordare creativă și strategică unică.</p>
+
+<p>La Creator Flow, gestionăm bugete pe ambele platforme și am observat că cele mai performante afaceri din Cluj și din România sunt cele care înțeleg să folosească aceste instrumente în mod complementar.</p>
+
+<h2>Google Ads: Răspunsul la nevoile imediate ale clienților</h2>
+
+<p>Google Ads este regele "intenției". Atunci când un utilizator tastează un cuvânt cheie în motorul de căutare, el caută activ o soluție, un produs sau o informație. Dacă reclama ta apare acolo, ești exact în fața unui om pregătit să cumpere.</p>
+
+<h3>Când să alegi Google Ads?</h3>
+
+<ul><li>  <strong>Servicii de urgență:</strong> Dacă ești un instalator în Cluj sau o firmă de tractări, oamenii te vor căuta pe Google când au o problemă, nu vor aștepta să vadă o reclamă pe Facebook.</li>
+<li>  <strong>Produse de necesitate:</strong> Obiecte pe care oamenii le cumpără bazându-se pe specificații tehnice sau utilitate imediată.</li>
+<li>  <strong>B2B:</strong> Managerii caută furnizori de servicii profesionale folosind termeni specifici de căutare.</li>
+</ul>
+<p>Principalul dezavantaj în Google Ads este că poți licita doar pe volumul de căutare existent. Dacă nimeni nu caută produsul tău inovator, Google Ads nu te poate ajuta să creezi acea cerere de la zero.</p>
+
+<h2>Facebook Ads: Crearea nevoii și targetarea prin interese</h2>
+
+<p>Dacă Google este despre "Search", Facebook (Meta) este despre "Discovery". Oamenii intră pe Facebook și Instagram pentru a se relaxa și a socializa, nu neapărat pentru a cumpăra. Totuși, prin reclame vizuale atractive, poți crea o nevoie pe care utilizatorul nu știa că o are.</p>
+
+<h3>Când să alegi Facebook Ads?</h3>
+
+<ul><li>  <strong>Produse vizuale / Lifestyle:</strong> Modă, design interior, gadgeturi noi sau restaurante în Cluj. Imaginile și clipurile video fac toată treaba aici.</li>
+<li>  <strong>Lansări de produse noi:</strong> Când aduci ceva nou pe piață și trebuie să educi audiența și să generezi awareness.</li>
+<li>  <strong>Targetare demo-psihografică:</strong> Vrei să ajungi la "femei de 30-40 de ani, pasionate de yoga, care locuiesc în cartierul Gheorgheni"? Facebook este instrumentul imbatabil pentru asta.</li>
+</ul>
+<p>Provocarea pe Facebook este "oboseala reclamelor" (ad fatigue). Trebuie să reînnoiești constant vizualurile pentru a menține atenția audienței, spre deosebire de Google unde un text bun poate funcționa luni de zile.</p>
+
+<h2>Remarketing: Cum îi aduci înapoi pe cei care au plecat</h2>
+
+<p>Aici se întâmplă magia în strategiile de <strong>campanii Google Ads Facebook Ads</strong>. Majoritatea vizitatorilor nu cumpără la prima vizită pe site. Prin remarketing, le reamintim de brandul nostru.</p>
+
+<p>O strategie de succes pe care o aplicăm la Creator Flow este următoarea:</p>
+<li> Atragem trafic calificat prin Google Ads (oameni care caută produsul).</li>
+<li> Îi urmărim pe acești vizitatori pe Facebook și Instagram cu testimoniale și oferte speciale prin Meta Ads.</li>
+
+<p>Această abordare multi-channel crește exponențial rata de conversie, deoarece brandul tău pare să fie peste tot, construind o autoritate imensă în ochii potențialului client.</p>
+
+<h2>Costuri și ROI: Analiza cifrelor</h2>
+
+<p>În general, Facebook Ads are un cost per click (CPC) mai mic decât Google Ads. Totuși, traficul de pe Google este adesea de o calitate mai mare ("fierbinte"). Nu te lăsa păcălit de click-urile ieftine dacă acestea nu se transformă în vânzări. Obiectivul nostru este întotdeauna optimizarea ROAS (Return on Ad Spend) – câți lei se întorc în buzunarul tău pentru fiecare leu investit.</p>
+
+<h3>Optimizarea Scorului de Calitate și a Relevanței</h3>
+
+<p>Pe ambele platforme, calitatea contează. Google te penalizează cu prețuri mai mari dacă site-ul tău se încarcă greu sau nu este relevant pentru cuvântul cheie. Facebook îți scade reach-ul dacă reclama ta nu primește interacțiuni pozitive. Consultanța noastră se concentrează pe îmbunătățirea acestor indicatori tehnici pentru a-ți maximiza bugetul.</p>
+
+<h2>Decizia Finală: Ce alegi pentru afacerea ta din Cluj?</h2>
+
+<p>Dacă ai un buget limitat, începe cu platforma unde se află clienții tăi în momentul deciziei. Dacă produsul tău rezolvă o problemă clară, mergi pe Google. Dacă produsul tău este unul emoțional sau vizual, alege Facebook. Pe măsură ce afacerea crește, integrarea ambelor platforme devine obligatorie pentru a domina piața locală și națională.</p>
+
+<h2>Checklist pentru lansarea campaniilor PPC</h2>
+
+<ul><li>[ ] Ai setat corect obiectivele campaniei (Vânzări, Lead-uri, Trafic)?</li>
+<li>[ ] Tracking-ul (Google Tag Manager, Facebook Pixel) este instalat și testează corect conversiile?</li>
+<li>[ ] Landing page-ul este optimizat pentru mobil și are un mesaj clar (CTA)?</li>
+<li>[ ] Ai pregătit cel puțin 3 variante de reclame pentru a testa care funcționează mai bine?</li>
+<li>[ ] Ai un buget setat pentru testare (learning phase) de cel puțin 2-4 săptămâni?</li>
+</ul>
+<h2>Întrebări Frecvente</h2>
+
+<h3>Care platformă este mai ieftină?</h3>
+<p>Depinde de industria ta. Facebook Ads are de obicei un CPC mai mic, fiind o platformă de afișare. Google Ads tinde să fie mai scump deoarece licitezi pe o intenție directă de cumpărare. Totuși, profitabilitatea finală depinde de rata de conversie a site-ului tău.</p>
+
+<h3>Pot rula campanii pe ambele platforme simultan?</h3>
+<p>Da, și este chiar recomandat pentru afacerile care vor să crească rapid. O strategie integrată îți permite să acoperi atât cererea activă, cât și să generezi awareness constant. Remarketing-ul cross-platform este una dintre cele mai profitabile tactici de marketing digital.</p>
+
+<h3>Cât durează până văd primele vânzări?</h3>
+<p>Spre deosebire de SEO, reclamele plătite aduc rezultate imediate. Poți avea primele vânzări la câteva ore după ce campaniile au fost aprobate. Totuși, platformele au nevoie de o perioadă de învățare (aprox. 50 de conversii) pentru a-și optimiza algoritmii de livrare.</p>
+
+<h3>Trebuie să schimb des reclamele?</h3>
+<p>Pe Facebook, da. Vizualurile trebuie reîmprospătate la 2-4 săptămâni pentru a evita saturarea audienței. Pe Google Ads, dacă ai un text care convertește bine, acesta poate rămâne stabil pentru perioade mult mai lungi.</p>
+
+<p>---</p>
+
+<h2>Concluzie</h2>
+
+<p>Succesul în <strong>campanii Google Ads Facebook Ads</strong> nu vine din setări automate, ci din înțelegerea profundă a clientului tău. Creator Flow te ajută să navighezi între aceste două platforme gigant, alegând mixul perfect care să aducă profit afacerii tale. Indiferent că ești un startup în Cluj sau o companie consolidată, publicitatea plătită este cel mai rapid mod de a scalat. Hai să punem cifrele să lucreze pentru tine!</p>17:["$","article",null,{"className":"section-shell","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Campanii Google Ads și Facebook Ads: Ghidul comparativ\",\"description\":\"Află care platformă ți se potrivește: campanii Google Ads Facebook Ads. Strategii de targetare și optimizare a conversiilor pentru afacerea ta.\",\"image\":\"https://speedlab.emobipedia.com/images/blog/campanii-google-ads-facebook-ads-comparatie.webp\",\"author\":{\"@type\":\"Organization\",\"name\":\"Creator Flow\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Creator Flow\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://speedlab.emobipedia.com/blog/campanii-google-ads-facebook-ads-comparatie\"}}"}}],null,["$","div",null,{"className":"site-container","children":[["$","div",null,{"className":"grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Publicitate Online"}],["$","h1",null,{"className":"display-title mt-6 max-w-4xl text-balance","children":"Campanii Google Ads și Facebook Ads: Ghidul comparativ"}],"",["$","p",null,{"className":"section-copy mt-4 max-w-2xl","children":"Află care platformă ți se potrivește: campanii Google Ads Facebook Ads. Strategii de targetare și optimizare a conversiilor pentru afacerea ta."}]]}],["$","div",null,{"className":"surface overflow-hidden rounded-[2rem] p-3 md:p-4","children":["$","div",null,{"className":"relative aspect-[4/3] overflow-hidden rounded-[1.6rem]","children":["$","$L21",null,{"src":"/images/blog/campanii-google-ads-facebook-ads-comparatie.webp","alt":"Campanii Google Ads și Facebook Ads: Ghidul comparativ","fill":true,"priority":true,"className":"object-cover"}]}]}]]}],["$","div",null,{"className":"mt-12 max-w-3xl blog-content","children":["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$22"}}]}],"$L23",false,"$L24"]}]]}]
+23:["$","div",null,{"className":"mt-10 flex flex-wrap gap-3 max-w-3xl","children":[["$","span","PPC Romania",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","PPC Romania"]}],["$","span","promovare platită Cluj",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","promovare platită Cluj"]}],["$","span","Google Ads vs Meta Ads",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","Google Ads vs Meta Ads"]}],["$","span","optimizare conversii",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","optimizare conversii"]}]]}]
+24:["$","div",null,{"className":"mt-12 max-w-3xl","children":["$","$L13",null,{"href":"/blog","className":"premium-button premium-button-secondary inline-flex","children":"← Înapoi la blog"}]}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#212121"}]]
+19:null
+1b:{"metadata":[["$","title","0",{"children":"Campanii Google Ads și Facebook Ads: Ghidul comparativ | Creator Flow Blog | CreativeFlow"}],["$","meta","1",{"name":"description","content":"Află care platformă ți se potrivește: campanii Google Ads Facebook Ads. Strategii de targetare și optimizare a conversiilor pentru afacerea ta."}],["$","meta","2",{"name":"keywords","content":"PPC Romania, promovare platită Cluj, Google Ads vs Meta Ads, optimizare conversii"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://speedlab.emobipedia.com/blog/campanii-google-ads-facebook-ads-comparatie/"}],["$","meta","5",{"property":"og:title","content":"Campanii Google Ads și Facebook Ads: Ghidul comparativ"}],["$","meta","6",{"property":"og:description","content":"Află care platformă ți se potrivește: campanii Google Ads Facebook Ads. Strategii de targetare și optimizare a conversiilor pentru afacerea ta."}],["$","meta","7",{"property":"og:image","content":"https://speedlab.emobipedia.com/images/blog/campanii-google-ads-facebook-ads-comparatie.webp"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Campanii Google Ads și Facebook Ads: Ghidul comparativ"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"CreativeFlow – Agenție Marketing Digital Cluj"}],["$","meta","14",{"name":"twitter:description","content":"Strategie, creativitate și execuție pentru brandul tău. Marketing digital care aduce rezultate măsurabile."}],["$","meta","15",{"name":"twitter:image","content":"https://speedlab.emobipedia.com/images/blog/campanii-google-ads-facebook-ads-comparatie.webp"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","meta","18",{"name":"twitter:image:alt","content":"Campanii Google Ads și Facebook Ads: Ghidul comparativ"}]],"error":null,"digest":"$undefined"}
+20:"$1b:metadata"

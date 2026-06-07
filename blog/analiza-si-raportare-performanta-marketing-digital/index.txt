@@ -1,0 +1,108 @@
+1:"$Sreact.fragment"
+2:I[1398,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+3:I[9766,[],""]
+4:I[960,["39","static/chunks/app/error-9eb45a9439e0ce32.js"],"default"]
+5:I[8924,[],""]
+12:I[7150,[],""]
+:HL["/_next/static/css/157d6c32d17b04c6.css","style"]
+0:{"P":null,"b":"X6VMD5qJBPqdEmsn3kSKO","p":"","c":["","blog","analiza-si-raportare-performanta-marketing-digital",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","analiza-si-raportare-performanta-marketing-digital","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/157d6c32d17b04c6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"scroll-smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"CreativeFlow\",\"url\":\"https://speedlab.emobipedia.com\",\"logo\":\"https://speedlab.emobipedia.com/logo.png\",\"description\":\"Agenție de marketing digital full-service în Cluj-Napoca. Publicitate online, SEO, branding și strategie de conținut.\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Str. Observatorului 34\",\"addressLocality\":\"Cluj-Napoca\",\"addressRegion\":\"Cluj\",\"postalCode\":\"400000\",\"addressCountry\":\"RO\"},\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer support\",\"email\":\"contact@speedlab.emobipedia.com\",\"availableLanguage\":[\"Romanian\",\"English\"]},\"sameAs\":[\"https://facebook.com/creativeflow\",\"https://instagram.com/creativeflow\",\"https://linkedin.com/company/creativeflow\"]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Acasă\",\"item\":\"https://speedlab.emobipedia.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Servicii\",\"item\":\"https://speedlab.emobipedia.com/servicii\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Blog\",\"item\":\"https://speedlab.emobipedia.com/blog\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Contact\",\"item\":\"https://speedlab.emobipedia.com/contact\"}]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"CreativeFlow\",\"image\":\"https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=630&fit=crop\",\"@id\":\"https://speedlab.emobipedia.com/#business\",\"url\":\"https://speedlab.emobipedia.com\",\"telephone\":\"+40 7xx xxx xxx\",\"priceRange\":\"$$\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Str. Observatorului 34\",\"addressLocality\":\"Cluj-Napoca\",\"addressRegion\":\"Cluj\",\"postalCode\":\"400000\",\"addressCountry\":\"RO\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":46.7712,\"longitude\":23.6236},\"openingHoursSpecification\":{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\"],\"opens\":\"09:00\",\"closes\":\"18:00\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Cluj-Napoca\",\"sameAs\":\"https://en.wikipedia.org/wiki/Cluj-Napoca\"},{\"@type\":\"Country\",\"name\":\"România\",\"sameAs\":\"https://en.wikipedia.org/wiki/Romania\"}]}"}}]]}],["$","body",null,{"className":"__variable_f367f3 __variable_ed3508 antialiased selection:bg-[#ff6600]/30 selection:text-white","children":["$","div",null,{"className":"page-shell","children":[["$","div",null,{"className":"bg-orb bg-orb-left"}],["$","div",null,{"className":"bg-orb bg-orb-right"}],["$","$L2",null,{}],["$","div",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$4","errorStyles":[],"errorScripts":[],"template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"section-shell flex flex-col items-center justify-center min-h-[50vh] text-center","children":["$","div",null,{"className":"site-container max-w-lg","children":["$L6","$L7","$L8","$L9"]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$La","$Lb","$Lc"]}]}]]}]]}],{"children":["blog","$Ld",{"children":[["slug","analiza-si-raportare-performanta-marketing-digital","d"],"$Le",{"children":["__PAGE__","$Lf",{},null,false]},null,false]},null,false]},["$L10",[],[]],false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+13:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-1cbf59d25a49fb83.js","953","static/chunks/app/blog/%5Bslug%5D/page-8e2905f477e96cb4.js"],""]
+14:I[8455,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+15:I[5423,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+16:I[4714,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+18:I[4431,[],"OutletBoundary"]
+1a:I[5278,[],"AsyncMetadataOutlet"]
+1c:I[4431,[],"ViewportBoundary"]
+1e:I[4431,[],"MetadataBoundary"]
+1f:"$Sreact.suspense"
+6:["$","span",null,{"className":"eyebrow mx-auto","children":"404"}]
+7:["$","h1",null,{"className":"display-title mt-6","children":"Pagina nu a fost găsită"}]
+8:["$","p",null,{"className":"section-copy mt-4","children":"Pagina pe care o cauți nu există sau a fost mutată."}]
+9:["$","$L13",null,{"href":"/","className":"premium-button premium-button-primary mt-8 inline-flex","children":"Înapoi la Acasă"}]
+a:["$","$L14",null,{}]
+b:["$","$L15",null,{}]
+c:["$","$L16",null,{}]
+d:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+e:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+f:["$","$1","c",{"children":["$L17",null,["$","$L18",null,{"children":["$L19",["$","$L1a",null,{"promise":"$@1b"}]]}]]}]
+10:["$","div","l",{"className":"section-shell flex flex-col items-center justify-center min-h-[50vh]","children":["$","div",null,{"className":"site-container text-center","children":["$","div",null,{"className":"inline-flex items-center gap-2 text-white/40","children":[["$","svg",null,{"className":"h-5 w-5 animate-spin","viewBox":"0 0 24 24","fill":"none","xmlns":"http://www.w3.org/2000/svg","children":[["$","circle",null,{"cx":"12","cy":"12","r":"10","stroke":"currentColor","strokeWidth":"4","className":"opacity-25"}],["$","path",null,{"fill":"currentColor","d":"M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z","className":"opacity-75"}]]}],["$","span",null,{"className":"text-sm","children":"Se încarcă..."}]]}]}]}]
+11:["$","$1","h",{"children":[null,[["$","$L1c",null,{"children":"$L1d"}],null],["$","$L1e",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1f",null,{"fallback":null,"children":"$L20"}]}]}]]}]
+21:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-1cbf59d25a49fb83.js","953","static/chunks/app/blog/%5Bslug%5D/page-8e2905f477e96cb4.js"],"Image"]
+22:T1c20,<p># Analiză și raportare: Transformarea datelor în acțiuni strategice</p>
+
+<p>În marketingul digital, totul este măsurabil. Spre deosebire de publicitatea tradițională, unde este greu de estimat câți oameni au cumpărat după ce au văzut un panou publicitar, online poți urmări fiecare leu investit. Totuși, volumul imens de date poate fi copleșitor. Fără o strategie clară de <strong>analiza si raportare</strong>, datele sunt doar cifre pe un ecran. Rolul unei agenții performante este să extragă "insight-uri" valoroase din aceste date și să le transforme în decizii care să crească profitul afacerii tale.</p>
+
+<p>La Creator Flow, transparența este valoarea noastră de bază. Nu ne ascundem în spatele unor termeni tehnici complicați; îți arătăm exact ce funcționează, ce nu funcționează și ce facem pentru a îmbunătăți rezultatele.</p>
+
+<h2>Configurarea corectă a ecosistemului de tracking (GTM & GA4)</h2>
+
+<p>Analiza de calitate începe cu o implementare tehnică impecabilă. Dacă datele pe care le colectezi sunt eronate, deciziile tale vor fi la fel. Folosim Google Tag Manager (GTM) pentru a gestiona toate scripturile de urmărire fără a îngreuna site-ul și Google Analytics 4 (GA4) pentru a monitoriza comportamentul utilizatorilor.</p>
+
+<h3>De ce este GA4 esențial în 2026?</h3>
+
+<p>GA4 nu este doar o actualizare a vechiului Analytics, ci un mod complet nou de a privi datele, bazat pe evenimente. Ne permite să urmărim parcursul clientului pe diverse dispozitive (cross-device) și să înțelegem mai bine cum interacționează oamenii cu site-ul tău înainte de a deveni clienți. Configurarea corectă a conversiilor (vânzări, telefoane, formulare) în GA4 este fundamentul oricărei strategii de marketing digital de succes.</p>
+
+<h2>KPI-urile care contează vs Metricile de vanitate</h2>
+
+<p>Una dintre cele mai mari capcane în marketing este concentrarea pe "metrici de vanitate": numărul de like-uri, numărul de fani sau numărul de afișări. Deși acestea pot arăta bine în rapoartele estetice, ele nu plătesc facturile. Într-o strategie serioasă de <strong>analiza si raportare</strong>, ne concentrăm pe indicatorii cheie de performanță (KPI) care au impact direct în contul tău bancar:</p>
+
+<li> <strong>ROAS (Return on Ad Spend):</strong> Câți lei ai generat pentru fiecare leu cheltuit pe reclame?</li>
+<li> <strong>CPA (Cost per Acquisition):</strong> Cât te costă să aduci un client nou?</li>
+<li> <strong>Conversion Rate (Rata de Conversie):</strong> Ce procent din vizitatori finalizează o acțiune dorită?</li>
+<li> <strong>LTV (Lifetime Value):</strong> Cât profit îți aduce un client pe întreaga durată a relației cu brandul tău?</li>
+
+<h2>Transparența Creator Flow: Rapoarte pe care le înțelegi</h2>
+
+<p>Rapoartele noastre nu sunt doar tabele cu cifre. Folosim Google Looker Studio pentru a crea dashboard-uri vizuale, intuitive și ușor de parcurs. Acestea îți oferă o imagine clară asupra performanței în timp real.</p>
+
+<h3>Structura unui Raport Lunar de Performanță:</h3>
+<ul><li>  <strong>Sumar Executiv:</strong> Rezultatele principale și gradul de atingere a obiectivelor.</li>
+<li>  <strong>Analiza Canalelor:</strong> Performanța detaliată pe Google Ads, Facebook Ads, SEO și Social Media.</li>
+<li>  <strong>Insight-uri și Recomandări:</strong> Ce am învățat în ultima lună și ce schimbări propunem pentru luna următoare.</li>
+<li>  <strong>Plan de Acțiune:</strong> Pașii concreți pentru perioada viitoare.</li>
+</ul>
+<h2>Cum folosim datele pentru optimizare (A/B Testing)</h2>
+
+<p>Analiza nu este doar despre trecut, ci despre optimizarea viitorului. Prin teste A/B, comparăm două variante de reclame sau două variante de pagini pe site pentru a vedea care performează mai bine. Datele ne spun adevărul: poate o imagine cu o echipă umană convertește mai bine decât o imagine de produs. Luând decizii bazate pe dovezi, eliminăm subiectivitatea și riscul din marketing.</p>
+
+<h3>Atribuirea Conversiilor: Cine merită creditul?</h3>
+
+<p>Un client poate vedea o reclamă pe Facebook, apoi să te caute pe Google și în final să cumpere după ce a primit un email. Cine a generat vânzarea? Analiza avansată de atribuire ne ajută să înțelegem importanța fiecărui canal în mixul de marketing, permițându-ne să alocăm bugetul acolo unde are cel mai mare impact.</p>
+
+<h2>Importanța monitorizării competiției</h2>
+
+<p>Raportarea noastră include și o componentă de analiză competitivă. Monitorizăm vizibilitatea brandului tău în comparație cu principalii competitori din Cluj. Dacă un competitor crește agresiv pe un anumit segment, datele ne vor alerta și vom putea reacționa strategic înainte ca acesta să îți fure din cota de piață.</p>
+
+<h2>Checklist pentru o analiză web corectă</h2>
+
+<ul><li>[ ] GTM și GA4 sunt instalate și colectează date fără erori.</li>
+<li>[ ] Toate conversiile importante (vânzări, lead-uri) sunt urmărite corect.</li>
+<li>[ ] Avem dashboard-uri de raportare care se actualizează automat.</li>
+<li>[ ] Bugetele sunt realocate lunar în funcție de performanța canalelor.</li>
+<li>[ ] Datele sunt folosite pentru a genera teste A/B și optimizări de conținut.</li>
+</ul>
+<h2>Întrebări Frecvente</h2>
+
+<h3>Ce este GA4 și de ce este obligatoriu?</h3>
+<p>Google Analytics 4 este noua generație de monitorizare web, obligatorie după retragerea versiunii vechi (Universal Analytics). GA4 oferă o flexibilitate mult mai mare în urmărirea evenimentelor complexe și este mult mai bine aliniat la reglementările actuale privind confidențialitatea datelor (GDPR).</p>
+
+<h3>Cât de des ar trebui să primesc rapoarte de marketing?</h3>
+<p>Recomandăm rapoarte lunare detaliate pentru o viziune strategică, dar oferim clienților noștri dashboard-uri în timp real care pot fi accesate oricând. În cazul campaniilor foarte dinamice, monitorizarea și ajustările se fac zilnic sau săptămânal.</p>
+
+<h3>Pot vedea exact de unde vin clienții mei?</h3>
+<p>Da, prin folosirea parametrilor UTM și a sistemelor de tracking corect configurate, putem identifica sursa fiecărei conversii: dacă a venit dintr-o reclamă specifică, dintr-o căutare organică sau dintr-o postare pe rețelele sociale.</p>
+
+<h3>De ce sunt rezultatele diferite în Facebook față de Google Analytics?</h3>
+<p>Aceasta este o problemă comună cauzată de modelele diferite de atribuire. Facebook tinde să își aroge meritul pentru orice vânzare survenită după vizualizarea unei reclame, în timp ce Google Analytics folosește adesea modelul "last click". Noi te ajutăm să reconciliezi aceste date pentru a avea o imagine reală a performanței.</p>
+
+<p>---</p>
+
+<h2>Concluzie</h2>
+
+<p>Fără <strong>analiza si raportare</strong>, marketingul este doar un joc de noroc. La Creator Flow, punem datele la treabă pentru a-ți oferi controlul total asupra investiției tale. Când știi exact ce se întâmplă cu fiecare leu, poți investi cu încredere și poți crește afacerea într-un mod sustenabil. Hai să transformăm datele tale în motorul tău de profit!</p>17:["$","article",null,{"className":"section-shell","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Analiză și raportare performanță marketing digital | Ghid complet\",\"description\":\"Analiză și raportare performanță marketing digital – învață să optimizezi rezultatele campaniilor cu ajutorul agenției Creator Flow Cluj.\",\"image\":\"https://speedlab.emobipedia.com/images/blog/analiza-si-raportare-performanta-marketing-digital.webp\",\"author\":{\"@type\":\"Organization\",\"name\":\"Creator Flow\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Creator Flow\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://speedlab.emobipedia.com/blog/analiza-si-raportare-performanta-marketing-digital\"}}"}}],null,["$","div",null,{"className":"site-container","children":[["$","div",null,{"className":"grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Analiză Web"}],["$","h1",null,{"className":"display-title mt-6 max-w-4xl text-balance","children":"Analiză și raportare performanță marketing digital | Ghid complet"}],"",["$","p",null,{"className":"section-copy mt-4 max-w-2xl","children":"Analiză și raportare performanță marketing digital – învață să optimizezi rezultatele campaniilor cu ajutorul agenției Creator Flow Cluj."}]]}],["$","div",null,{"className":"surface overflow-hidden rounded-[2rem] p-3 md:p-4","children":["$","div",null,{"className":"relative aspect-[4/3] overflow-hidden rounded-[1.6rem]","children":["$","$L21",null,{"src":"/images/blog/analiza-si-raportare-performanta-marketing-digital.webp","alt":"Analiză și raportare performanță marketing digital | Ghid complet","fill":true,"priority":true,"className":"object-cover"}]}]}]]}],["$","div",null,{"className":"mt-12 max-w-3xl blog-content","children":["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$22"}}]}],"$L23",false,"$L24"]}]]}]
+23:["$","div",null,{"className":"mt-10 flex flex-wrap gap-3 max-w-3xl","children":[["$","span","Google Analytics 4",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","Google Analytics 4"]}],["$","span","raportare marketing",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","raportare marketing"]}],["$","span","GA4 Romania",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","GA4 Romania"]}],["$","span","optimizare campanii date",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","optimizare campanii date"]}]]}]
+24:["$","div",null,{"className":"mt-12 max-w-3xl","children":["$","$L13",null,{"href":"/blog","className":"premium-button premium-button-secondary inline-flex","children":"← Înapoi la blog"}]}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#212121"}]]
+19:null
+1b:{"metadata":[["$","title","0",{"children":"Analiză și raportare performanță marketing digital | Ghid complet | Creator Flow Blog | CreativeFlow"}],["$","meta","1",{"name":"description","content":"Analiză și raportare performanță marketing digital – învață să optimizezi rezultatele campaniilor cu ajutorul agenției Creator Flow Cluj."}],["$","meta","2",{"name":"keywords","content":"Google Analytics 4, raportare marketing, GA4 Romania, optimizare campanii date"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://speedlab.emobipedia.com/blog/analiza-si-raportare-performanta-marketing-digital/"}],["$","meta","5",{"property":"og:title","content":"Analiză și raportare performanță marketing digital | Ghid complet"}],["$","meta","6",{"property":"og:description","content":"Analiză și raportare performanță marketing digital – învață să optimizezi rezultatele campaniilor cu ajutorul agenției Creator Flow Cluj."}],["$","meta","7",{"property":"og:image","content":"https://speedlab.emobipedia.com/images/blog/analiza-si-raportare-performanta-marketing-digital.webp"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Analiză și raportare performanță marketing digital | Ghid complet"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"CreativeFlow – Agenție Marketing Digital Cluj"}],["$","meta","14",{"name":"twitter:description","content":"Strategie, creativitate și execuție pentru brandul tău. Marketing digital care aduce rezultate măsurabile."}],["$","meta","15",{"name":"twitter:image","content":"https://speedlab.emobipedia.com/images/blog/analiza-si-raportare-performanta-marketing-digital.webp"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","meta","18",{"name":"twitter:image:alt","content":"Analiză și raportare performanță marketing digital | Ghid complet"}]],"error":null,"digest":"$undefined"}
+20:"$1b:metadata"

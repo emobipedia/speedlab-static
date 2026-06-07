@@ -1,0 +1,108 @@
+1:"$Sreact.fragment"
+2:I[1398,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+3:I[9766,[],""]
+4:I[960,["39","static/chunks/app/error-9eb45a9439e0ce32.js"],"default"]
+5:I[8924,[],""]
+12:I[7150,[],""]
+:HL["/_next/static/css/157d6c32d17b04c6.css","style"]
+0:{"P":null,"b":"X6VMD5qJBPqdEmsn3kSKO","p":"","c":["","blog","consultanta-marketing-digital-cluj-importanta",""],"i":false,"f":[[["",{"children":["blog",{"children":[["slug","consultanta-marketing-digital-cluj-importanta","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/157d6c32d17b04c6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"scroll-smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"CreativeFlow\",\"url\":\"https://speedlab.emobipedia.com\",\"logo\":\"https://speedlab.emobipedia.com/logo.png\",\"description\":\"Agenție de marketing digital full-service în Cluj-Napoca. Publicitate online, SEO, branding și strategie de conținut.\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Str. Observatorului 34\",\"addressLocality\":\"Cluj-Napoca\",\"addressRegion\":\"Cluj\",\"postalCode\":\"400000\",\"addressCountry\":\"RO\"},\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer support\",\"email\":\"contact@speedlab.emobipedia.com\",\"availableLanguage\":[\"Romanian\",\"English\"]},\"sameAs\":[\"https://facebook.com/creativeflow\",\"https://instagram.com/creativeflow\",\"https://linkedin.com/company/creativeflow\"]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Acasă\",\"item\":\"https://speedlab.emobipedia.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Servicii\",\"item\":\"https://speedlab.emobipedia.com/servicii\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Blog\",\"item\":\"https://speedlab.emobipedia.com/blog\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Contact\",\"item\":\"https://speedlab.emobipedia.com/contact\"}]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"CreativeFlow\",\"image\":\"https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=630&fit=crop\",\"@id\":\"https://speedlab.emobipedia.com/#business\",\"url\":\"https://speedlab.emobipedia.com\",\"telephone\":\"+40 7xx xxx xxx\",\"priceRange\":\"$$\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Str. Observatorului 34\",\"addressLocality\":\"Cluj-Napoca\",\"addressRegion\":\"Cluj\",\"postalCode\":\"400000\",\"addressCountry\":\"RO\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":46.7712,\"longitude\":23.6236},\"openingHoursSpecification\":{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\"],\"opens\":\"09:00\",\"closes\":\"18:00\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Cluj-Napoca\",\"sameAs\":\"https://en.wikipedia.org/wiki/Cluj-Napoca\"},{\"@type\":\"Country\",\"name\":\"România\",\"sameAs\":\"https://en.wikipedia.org/wiki/Romania\"}]}"}}]]}],["$","body",null,{"className":"__variable_f367f3 __variable_ed3508 antialiased selection:bg-[#ff6600]/30 selection:text-white","children":["$","div",null,{"className":"page-shell","children":[["$","div",null,{"className":"bg-orb bg-orb-left"}],["$","div",null,{"className":"bg-orb bg-orb-right"}],["$","$L2",null,{}],["$","div",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$4","errorStyles":[],"errorScripts":[],"template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"section-shell flex flex-col items-center justify-center min-h-[50vh] text-center","children":["$","div",null,{"className":"site-container max-w-lg","children":["$L6","$L7","$L8","$L9"]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$La","$Lb","$Lc"]}]}]]}]]}],{"children":["blog","$Ld",{"children":[["slug","consultanta-marketing-digital-cluj-importanta","d"],"$Le",{"children":["__PAGE__","$Lf",{},null,false]},null,false]},null,false]},["$L10",[],[]],false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+13:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-1cbf59d25a49fb83.js","953","static/chunks/app/blog/%5Bslug%5D/page-8e2905f477e96cb4.js"],""]
+14:I[8455,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+15:I[5423,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+16:I[4714,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-348240efb80cacca.js"],"default"]
+18:I[4431,[],"OutletBoundary"]
+1a:I[5278,[],"AsyncMetadataOutlet"]
+1c:I[4431,[],"ViewportBoundary"]
+1e:I[4431,[],"MetadataBoundary"]
+1f:"$Sreact.suspense"
+6:["$","span",null,{"className":"eyebrow mx-auto","children":"404"}]
+7:["$","h1",null,{"className":"display-title mt-6","children":"Pagina nu a fost găsită"}]
+8:["$","p",null,{"className":"section-copy mt-4","children":"Pagina pe care o cauți nu există sau a fost mutată."}]
+9:["$","$L13",null,{"href":"/","className":"premium-button premium-button-primary mt-8 inline-flex","children":"Înapoi la Acasă"}]
+a:["$","$L14",null,{}]
+b:["$","$L15",null,{}]
+c:["$","$L16",null,{}]
+d:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+e:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+f:["$","$1","c",{"children":["$L17",null,["$","$L18",null,{"children":["$L19",["$","$L1a",null,{"promise":"$@1b"}]]}]]}]
+10:["$","div","l",{"className":"section-shell flex flex-col items-center justify-center min-h-[50vh]","children":["$","div",null,{"className":"site-container text-center","children":["$","div",null,{"className":"inline-flex items-center gap-2 text-white/40","children":[["$","svg",null,{"className":"h-5 w-5 animate-spin","viewBox":"0 0 24 24","fill":"none","xmlns":"http://www.w3.org/2000/svg","children":[["$","circle",null,{"cx":"12","cy":"12","r":"10","stroke":"currentColor","strokeWidth":"4","className":"opacity-25"}],["$","path",null,{"fill":"currentColor","d":"M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z","className":"opacity-75"}]]}],["$","span",null,{"className":"text-sm","children":"Se încarcă..."}]]}]}]}]
+11:["$","$1","h",{"children":[null,[["$","$L1c",null,{"children":"$L1d"}],null],["$","$L1e",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1f",null,{"fallback":null,"children":"$L20"}]}]}]]}]
+21:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-1cbf59d25a49fb83.js","953","static/chunks/app/blog/%5Bslug%5D/page-8e2905f477e96cb4.js"],"Image"]
+22:T1c25,<p># Consultanță în marketing digital: Navigarea cu busola datelor</p>
+
+<p>Mulți antreprenori pornesc campanii de promovare bazându-se pe intuiție sau pe ceea ce văd la competiție. Însă, într-un mediu digital atât de complex ca cel actual, intuiția nu este suficientă. Riscul de a risipi bugete masive pe strategii ineficiente este imens. Aici intervine serviciul de <strong>consultanta marketing digital</strong>. Nu este vorba doar despre a seta niște reclame, ci despre a înțelege mecanismele profunde care fac un business să crească: analiza datelor, optimizarea funnel-ului de vânzări și alinierea fiecărei acțiuni la obiectivele de business.</p>
+
+<p>La Creator Flow, transformăm marketingul dintr-o "cheltuială" într-o investiție predictibilă. Consultantul de marketing devine busola care te ghidează prin zgomotul digital spre rezultate măsurabile.</p>
+
+<h2>Auditul: Înțelegerea stării actuale a afacerii</h2>
+
+<p>Orice proces de consultanță începe cu un audit riguros. Nu putem construi viitorul fără a înțelege prezentul. Analizăm site-ul tău din punct de vedere tehnic și al conversiei, evaluăm performanța campaniilor anterioare și monitorizăm amprenta ta digitală în comparație cu principalii competitori din Cluj și de la nivel național.</p>
+
+<p>Auditul ne permite să identificăm "scurgerile" din bugetul tău. Poate ai trafic pe site, dar oamenii nu cumpără. Poate plătești prea mult pe un click care nu convertește. Rolul nostru prin <strong>consultanta marketing digital</strong> este să scoatem la lumină aceste probleme și să propunem soluții imediate.</p>
+
+<h3>Identificarea Blocajelor Tehnice și de UX</h3>
+
+<p>Uneori, problema nu este la reclame, ci la experiența utilizatorului (UX). Un site care se încarcă greu sau un formular de contact prea complicat pot distruge orice campanie de marketing de succes. Consultantul analizează acest parcurs al clientului și recomandă optimizări care să fluidizeze procesul de achiziție.</p>
+
+<h2>Arhitectura unui funnel de vânzări profitabil</h2>
+
+<p>Marketingul modern nu este un singur eveniment, ci un proces. Un client are nevoie, în medie, de 7-10 interacțiuni cu un brand înainte de a avea încredere să cumpere. Prin <strong>consultanta marketing digital</strong>, construim arhitectura acestor interacțiuni, cunoscută sub numele de Funnel de Vânzări.</p>
+
+<li> <strong>Awareness (Conștientizare):</strong> Cum te descoperă oamenii?</li>
+<li> <strong>Consideration (Considerație):</strong> Cum le demonstrezi că ești soluția potrivită?</li>
+<li> <strong>Conversion (Conversie):</strong> Cum îi determini să facă pasul final?</li>
+<li> <strong>Loyalty (Loialitate):</strong> Cum îi transformi în clienți recurenți?</li>
+
+<p>Fiecare etapă necesită canale diferite și mesaje diferite. Consultanța te ajută să nu amesteci aceste etape și să nu ceri vânzarea prea devreme sau prea târziu.</p>
+
+<h2>Monitorizarea și optimizarea continuă</h2>
+
+<p>O strategie de marketing nu este ceva ce "setezi și uiți". Piața se schimbă, algoritmii se actualizează, iar competitorii reacționează. Serviciul nostru de consultanță presupune o monitorizare constantă a indicatorilor cheie de performanță (KPI). Ne uităm la ROAS (Return on Ad Spend), CPA (Cost per Acquisition) și LTV (Lifetime Value).</p>
+
+<p>Această abordare bazată pe date (Data-Driven) ne permite să facem ajustări fine în timp real. Dacă o campanie performează peste așteptări, creștem bugetul. Dacă o audiență nu mai reacționează, o schimbăm. Transparența este totală: știi exact ce funcționează și de ce.</p>
+
+<h3>Decizii bazate pe date, nu pe emoții</h3>
+
+<p>În business, deciziile luate la emoție sunt adesea costisitoare. "Mi se pare că reclama asta e frumoasă" nu este un argument valid. "Reclama aceasta are un click-through rate de 3% și a generat 10 vânzări" este un argument pe care îl folosim în sesiunile noastre de consultanță.</p>
+
+<h2>Importanța strategiei multi-channel</h2>
+
+<p>Consultanța te ajută să vezi imaginea de ansamblu. Nu te poți baza doar pe Facebook sau doar pe SEO. O afacere sănătoasă are un mix de canale care se susțin reciproc. SEO aduce trafic gratuit pe termen lung, în timp ce Google Ads aduce rezultate instantanee. Social media construiește comunitatea care va cumpăra în viitor. Noi te ajutăm să echilibrezi aceste investiții pentru a minimiza riscul și a maximiza profitul.</p>
+
+<h3>Optimizarea ROI (Return on Investment)</h3>
+
+<p>Obiectivul final al serviciilor de <strong>consultanta marketing digital</strong> este unul singur: creșterea rentabilității investiției tale. Fiecare leu cheltuit trebuie să se întoarcă multiplicat. Prin optimizarea constantă a fiecărui element din strategia ta, ne asigurăm că afacerea ta crește sănătos și sustenabil.</p>
+
+<h2>Checklist pentru o strategie digitală de succes</h2>
+
+<ul><li>[ ] Obiectivele de marketing sunt aliniate cu obiectivele financiare ale firmei.</li>
+<li>[ ] Avem un sistem de tracking (analiză) instalat și funcțional.</li>
+<li>[ ] Cunoaștem exact avatarul de client ideal (Buyer Persona).</li>
+<li>[ ] Mesajul de marketing este diferit de cel al competitorilor.</li>
+<li>[ ] Avem un plan de acțiune pe termen scurt (3 luni) și lung (12 luni).</li>
+</ul>
+<h2>Întrebări Frecvente</h2>
+
+<h3>Ce presupune o sesiune de consultanță marketing digital?</h3>
+<p>O sesiune tipică implică analiza rapoartelor actuale de performanță, identificarea blocajelor în procesul de vânzare, revizuirea strategiei de conținut și propunerea unor acțiuni concrete pentru optimizarea bugetelor. Primești o foaie de parcurs clară, nu doar concepte teoretice.</p>
+
+<h3>Cui i se adresează serviciile de consultanță?</h3>
+<p>Serviciile noastre se adresează companiilor care au deja bugete de marketing, dar simt că nu obțin rezultatele dorite, precum și antreprenorilor care vor să lanseze un proiect nou și au nevoie de o strategie corectă de la bun început pentru a evita greșelile costisitoare.</p>
+
+<h3>Cât costă serviciile de consultanță?</h3>
+<p>Costul variază în funcție de complexitatea proiectului și de nivelul de implicare necesar. Oferim atât sesiuni punctuale de consultanță, cât și abonamente lunare de strategie continuă. Consideră acest serviciu ca pe o asigurare pentru bugetul tău de marketing.</p>
+
+<h3>Ce rezultate pot aștepta după consultanță?</h3>
+<p>Rezultatul principal este claritatea și eficiența. Vei ști exact pe ce canale să investești, ce mesaje să folosești și cum să măsori succesul. Pe termen mediu, clienții noștri observă o scădere a costurilor de achiziție și o creștere a vânzărilor totale.</p>
+
+<p>---</p>
+
+<h2>Concluzie</h2>
+
+<p>În marketingul digital, cel mai scump lucru este să nu știi ce faci. Consultanța oferită de Creator Flow îți oferă siguranța că ești pe drumul cel bun. Eliminăm presupunerile și construim împreună o strategie solidă, bazată pe date reale și experiență de piață. Ești gata să treci de la intuiție la cifre? Hai să discutăm strategia afacerii tale în Cluj!</p>17:["$","article",null,{"className":"section-shell","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Consultanță marketing digital: De la intuiție la cifre\",\"description\":\"Nu mai ghici în marketing. Descoperă serviciile de consultanță marketing digital de la Creator Flow și ia decizii bazate pe date reale.\",\"image\":\"https://speedlab.emobipedia.com/images/blog/consultanta-marketing-digital-cluj-importanta.webp\",\"author\":{\"@type\":\"Organization\",\"name\":\"Creator Flow\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Creator Flow\"},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://speedlab.emobipedia.com/blog/consultanta-marketing-digital-cluj-importanta\"}}"}}],null,["$","div",null,{"className":"site-container","children":[["$","div",null,{"className":"grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Consultanță"}],["$","h1",null,{"className":"display-title mt-6 max-w-4xl text-balance","children":"Consultanță marketing digital: De la intuiție la cifre"}],"",["$","p",null,{"className":"section-copy mt-4 max-w-2xl","children":"Nu mai ghici în marketing. Descoperă serviciile de consultanță marketing digital de la Creator Flow și ia decizii bazate pe date reale."}]]}],["$","div",null,{"className":"surface overflow-hidden rounded-[2rem] p-3 md:p-4","children":["$","div",null,{"className":"relative aspect-[4/3] overflow-hidden rounded-[1.6rem]","children":["$","$L21",null,{"src":"/images/blog/consultanta-marketing-digital-cluj-importanta.webp","alt":"Consultanță marketing digital: De la intuiție la cifre","fill":true,"priority":true,"className":"object-cover"}]}]}]]}],["$","div",null,{"className":"mt-12 max-w-3xl blog-content","children":["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$22"}}]}],"$L23",false,"$L24"]}]]}]
+23:["$","div",null,{"className":"mt-10 flex flex-wrap gap-3 max-w-3xl","children":[["$","span","consultant marketing Cluj",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","consultant marketing Cluj"]}],["$","span","strategie digitala afaceri",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","strategie digitala afaceri"]}],["$","span","audit marketing digital",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","audit marketing digital"]}],["$","span","optimizare ROI",{"className":"surface-soft rounded-full px-4 py-1.5 text-xs text-white/50","children":["#","optimizare ROI"]}]]}]
+24:["$","div",null,{"className":"mt-12 max-w-3xl","children":["$","$L13",null,{"href":"/blog","className":"premium-button premium-button-secondary inline-flex","children":"← Înapoi la blog"}]}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#212121"}]]
+19:null
+1b:{"metadata":[["$","title","0",{"children":"Consultanță marketing digital: De la intuiție la cifre | Creator Flow Blog | CreativeFlow"}],["$","meta","1",{"name":"description","content":"Nu mai ghici în marketing. Descoperă serviciile de consultanță marketing digital de la Creator Flow și ia decizii bazate pe date reale."}],["$","meta","2",{"name":"keywords","content":"consultant marketing Cluj, strategie digitala afaceri, audit marketing digital, optimizare ROI"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://speedlab.emobipedia.com/blog/consultanta-marketing-digital-cluj-importanta/"}],["$","meta","5",{"property":"og:title","content":"Consultanță marketing digital: De la intuiție la cifre"}],["$","meta","6",{"property":"og:description","content":"Nu mai ghici în marketing. Descoperă serviciile de consultanță marketing digital de la Creator Flow și ia decizii bazate pe date reale."}],["$","meta","7",{"property":"og:image","content":"https://speedlab.emobipedia.com/images/blog/consultanta-marketing-digital-cluj-importanta.webp"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Consultanță marketing digital: De la intuiție la cifre"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"CreativeFlow – Agenție Marketing Digital Cluj"}],["$","meta","14",{"name":"twitter:description","content":"Strategie, creativitate și execuție pentru brandul tău. Marketing digital care aduce rezultate măsurabile."}],["$","meta","15",{"name":"twitter:image","content":"https://speedlab.emobipedia.com/images/blog/consultanta-marketing-digital-cluj-importanta.webp"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","meta","18",{"name":"twitter:image:alt","content":"Consultanță marketing digital: De la intuiție la cifre"}]],"error":null,"digest":"$undefined"}
+20:"$1b:metadata"

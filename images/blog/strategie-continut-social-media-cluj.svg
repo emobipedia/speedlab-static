@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Social media image</title>
+  <desc id="desc">Cover for the social media strategy article.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="960" cy="120" r="155" fill="#ff6600" opacity="0.16"/>
+  <path d="M140 500 C 260 430, 360 430, 480 480 S 760 590, 1040 360" fill="none" stroke="#ff6600" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="140" cy="500" r="12" fill="#ff6600"/>
+  <circle cx="360" cy="430" r="12" fill="#ff6600"/>
+  <circle cx="480" cy="480" r="12" fill="#ff6600"/>
+  <circle cx="760" cy="590" r="12" fill="#ff6600"/>
+  <circle cx="1040" cy="360" r="12" fill="#ff6600"/>
+  <text x="80" y="175" fill="#ff6600" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="8">CREATOR FLOW</text>
+  <text x="80" y="320" fill="#ffffff" font-family="Outfit, Inter, Arial, sans-serif" font-size="72" font-weight="800">SOCIAL</text>
+  <text x="80" y="395" fill="#ffffff" font-family="Outfit, Inter, Arial, sans-serif" font-size="72" font-weight="800">MEDIA</text>
+  <text x="80" y="468" fill="#d1d5db" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="500">Engagement, continut si conversii reale</text>
+</svg>
